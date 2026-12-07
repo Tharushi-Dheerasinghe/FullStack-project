@@ -132,25 +132,8 @@ export const Footer = () => {
         <div className="border-t border-slate-200 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between text-slate-500 text-[11px] gap-4">
           <div className="flex items-center gap-4">
             <p>© 2026 Electro Card. All Rights Reserved. Precision Electronics & Hardware.</p>
-            <Link
-              to="/admin/daily-details"
-              className="text-slate-700 hover:text-black font-semibold flex items-center gap-1 border border-slate-300 px-2 py-0.5 rounded bg-slate-50"
-            >
-              <ExternalLink size={11} /> Admin Panel Wireframes
-            </Link>
           </div>
 
-          <div className="flex items-center gap-2">
-            <span className="text-slate-400 font-medium">Secure Payments:</span>
-            {['Bank Transfer', 'VISA', 'MasterCard', 'Cash on Delivery'].map((m) => (
-              <span
-                key={m}
-                className="bg-white border border-slate-200 px-2 py-0.5 rounded text-[10px] font-semibold text-slate-700"
-              >
-                {m}
-              </span>
-            ))}
-          </div>
         </div>
       </div>
     </footer>
