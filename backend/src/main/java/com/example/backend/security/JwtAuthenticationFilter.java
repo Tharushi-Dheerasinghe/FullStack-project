@@ -1,4 +1,4 @@
-package com.example.electro_card.security;
+package com.example.backend.security;
 
 import io.jsonwebtoken.JwtException;
 import jakarta.servlet.FilterChain;

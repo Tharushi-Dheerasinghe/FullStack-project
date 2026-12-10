@@ -1,4 +1,4 @@
-package com.example.electro_card.model;
+package com.example.backend.model;
 
 public enum Role {
     CUSTOMER,

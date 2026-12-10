@@ -1,4 +1,4 @@
-package com.example.electro_card.model;
+package com.example.backend.model;
 
 import lombok.*;
 import org.springframework.data.annotation.Id;

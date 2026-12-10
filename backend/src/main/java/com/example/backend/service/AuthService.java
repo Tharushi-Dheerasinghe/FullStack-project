@@ -1,19 +1,20 @@
 
-package com.example.electro_card.service;
+package com.example.backend.service;
 
-import com.example.electro_card.dto.AuthResponse;
-import com.example.electro_card.dto.LoginRequest;
-import com.example.electro_card.dto.RegisterRequest;
-import com.example.electro_card.dto.UserResponse;
-import com.example.electro_card.model.Role;
-import com.example.electro_card.model.User;
-import com.example.electro_card.repository.UserRepository;
-import com.example.electro_card.security.JwtService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
+
+import com.example.backend.dto.AuthResponse;
+import com.example.backend.dto.LoginRequest;
+import com.example.backend.dto.RegisterRequest;
+import com.example.backend.dto.UserResponse;
+import com.example.backend.model.Role;
+import com.example.backend.model.User;
+import com.example.backend.repository.UserRepository;
+import com.example.backend.security.JwtService;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -38,7 +39,7 @@ public class AuthService {
         Role assignedRole = Role.CUSTOMER;
 
         User user = User.builder()
-                .fullName(request.getFullname())
+                .fullName(resolveFullName(request))
                 .email(request.getEmail())
                 .password(passwordEncoder.encode(request.getPassword()))
                 .phone(request.getPhone())
@@ -94,5 +95,10 @@ public class AuthService {
                         .role(user.getRole().name().toLowerCase())
                         .build())
                 .build();
+    }
+
+    private String resolveFullName(RegisterRequest request) {
+        if (request.getName() != null && !request.getName().isBlank()) return request.getName();
+        return request.getFullname();
     }
 }

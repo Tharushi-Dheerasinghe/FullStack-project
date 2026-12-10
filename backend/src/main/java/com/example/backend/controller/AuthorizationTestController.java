@@ -1,4 +1,4 @@
-package com.example.electro_card.controller;
+package com.example.backend.controller;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

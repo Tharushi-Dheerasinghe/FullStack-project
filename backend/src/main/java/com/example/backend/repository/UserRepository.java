@@ -1,7 +1,8 @@
-package com.example.electro_card.repository;
+package com.example.backend.repository;
 
-import com.example.electro_card.model.User;
 import org.springframework.data.mongodb.repository.MongoRepository;
+
+import com.example.backend.model.User;
 
 import java.util.Optional;
 

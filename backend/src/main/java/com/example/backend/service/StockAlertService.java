@@ -1,9 +1,10 @@
-package com.example.electro_card.service;
+package com.example.backend.service;
 
-import com.example.electro_card.dto.LowStockAlert;
 import lombok.RequiredArgsConstructor;
 import org.springframework.messaging.simp.SimpMessagingTemplate;
 import org.springframework.stereotype.Service;
+
+import com.example.backend.dto.LowStockAlert;
 
 import java.time.LocalDateTime;
 

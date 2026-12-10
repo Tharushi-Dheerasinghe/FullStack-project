@@ -1,4 +1,4 @@
-package com.example.electro_card.dto;
+package com.example.backend.dto;
 
 public class AdminRegisterRequest {
     

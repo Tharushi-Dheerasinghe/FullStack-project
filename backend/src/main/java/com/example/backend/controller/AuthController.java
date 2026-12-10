@@ -1,12 +1,13 @@
-package com.example.electro_card.controller;
+package com.example.backend.controller;
 
-import com.example.electro_card.dto.AuthResponse;
-import com.example.electro_card.dto.LoginRequest;
-import com.example.electro_card.dto.RegisterRequest;
-import com.example.electro_card.service.AuthService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+
+import com.example.backend.dto.AuthResponse;
+import com.example.backend.dto.LoginRequest;
+import com.example.backend.dto.RegisterRequest;
+import com.example.backend.service.AuthService;
 
 @RestController
 @RequestMapping("/api/auth")

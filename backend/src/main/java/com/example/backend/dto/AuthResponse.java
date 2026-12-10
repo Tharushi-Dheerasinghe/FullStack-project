@@ -1,4 +1,4 @@
-package com.example.electro_card.dto;
+package com.example.backend.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

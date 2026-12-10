@@ -1,7 +1,6 @@
 
-package com.example.electro_card.config;
+package com.example.backend.config;
 
-import com.example.electro_card.security.JwtAuthenticationFilter;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -17,6 +16,8 @@ import org.springframework.security.web.authentication.UsernamePasswordAuthentic
 import org.springframework.web.cors.CorsConfiguration;
 import org.springframework.web.cors.CorsConfigurationSource;
 import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
+
+import com.example.backend.security.JwtAuthenticationFilter;
 
 import java.util.List;
 
@@ -107,10 +108,10 @@ public class SecurityConfig {
 
         CorsConfiguration configuration = new CorsConfiguration();
 
-        configuration.setAllowedOrigins(
+        configuration.setAllowedOriginPatterns(
                 List.of(
-                        "http://localhost:5173",
-                        "http://localhost:3000"
+                        "http://localhost:*",
+                        "http://127.0.0.1:*"
                 )
         );
 

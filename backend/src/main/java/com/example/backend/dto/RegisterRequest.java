@@ -1,6 +1,7 @@
-package com.example.electro_card.dto;
+package com.example.backend.dto;
 
-import com.example.electro_card.model.Role;
+import com.example.backend.model.Role;
+
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -12,8 +13,9 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 public class RegisterRequest {
     private String fullname;
+    private String name;
     private String email;
     private String password;
     private String phone;
-    
+
 }

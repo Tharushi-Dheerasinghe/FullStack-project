@@ -1,13 +1,14 @@
-package com.example.electro_card.service;
+package com.example.backend.service;
 
-import com.example.electro_card.dto.UpdateProfileRequest;
-import com.example.electro_card.dto.UserProfileResponse;
-import com.example.electro_card.model.Role;
-import com.example.electro_card.model.User;
-import com.example.electro_card.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
+
+import com.example.backend.dto.UpdateProfileRequest;
+import com.example.backend.dto.UserProfileResponse;
+import com.example.backend.model.Role;
+import com.example.backend.model.User;
+import com.example.backend.repository.UserRepository;
 
 import java.util.List;
 

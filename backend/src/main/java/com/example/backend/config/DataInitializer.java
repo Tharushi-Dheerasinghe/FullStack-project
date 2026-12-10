@@ -1,13 +1,14 @@
-package com.example.electro_card.config;
+package com.example.backend.config;
 
-import com.example.electro_card.model.Role;
-import com.example.electro_card.model.User;
-import com.example.electro_card.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.crypto.password.PasswordEncoder;
+
+import com.example.backend.model.Role;
+import com.example.backend.model.User;
+import com.example.backend.repository.UserRepository;
 
 @Configuration
 @RequiredArgsConstructor

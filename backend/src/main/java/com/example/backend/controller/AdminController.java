@@ -1,13 +1,14 @@
-package com.example.electro_card.controller;
+package com.example.backend.controller;
 
-import com.example.electro_card.dto.UserProfileResponse;
-import com.example.electro_card.model.Role;
-import com.example.electro_card.service.StockAlertService;
-import com.example.electro_card.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
+
+import com.example.backend.dto.UserProfileResponse;
+import com.example.backend.model.Role;
+import com.example.backend.service.StockAlertService;
+import com.example.backend.service.UserService;
 
 import java.util.List;
 
